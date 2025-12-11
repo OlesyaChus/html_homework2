@@ -1,0 +1,54 @@
+﻿body 
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+.pink {
+    color: pink;
+}
+
+.orange {
+    color: orange;
+}
+
+
+.bold {
+    font-weight: bold;
+}
+
+.italic {
+    font-style: italic;
+}
+
+
+.xxsmall {
+    font-size: 8px;
+}
+
+.xsmall {
+    font-size: 10px;
+}
+
+.small {
+    font-size: 12px;
+}
+
+.medium {
+    font-size: 16px;
+}
+
+.large {
+    font-size: 22px;
+}
+
+.xlarge {
+    font-size: 28px;
+}
+
+.xxlarge {
+    font-size: 36px;
+}
